@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #8b6447;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: #8c7869;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 4px;
+}
+
+.navbar a.active {
+  border-bottom: 3px solid #fff;
+}
+
+.hero {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+
+main h2 {
+  text-align: center;
+}
