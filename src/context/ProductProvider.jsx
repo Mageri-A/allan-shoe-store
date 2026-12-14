@@ -18,8 +18,20 @@ function ProductProvider({ children }) {
       .catch(() => setError("Could not load shoes. Is the server running?"));
   }, []);
 
+  // POST a new shoe
+  async function addProduct(product) {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(product),
+    });
+    if (!res.ok) throw new Error("Request failed");
+    const saved = await res.json();
+    setProducts((current) => [...current, saved]);
+  }
+
   return (
-    <ProductContext.Provider value={{ products, error }}>
+    <ProductContext.Provider value={{ products, error, addProduct }}>
       {children}
     </ProductContext.Provider>
   );

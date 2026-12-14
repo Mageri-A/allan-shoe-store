@@ -82,3 +82,31 @@ main h2,
 .shop .grid {
   flex: 4 1 320px;
 }
+.panel {
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #766253;
+  border-radius: 8px;
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.product-form input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #772a1a;
+  color: #fff;
+  cursor: pointer;
+}
