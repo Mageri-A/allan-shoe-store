@@ -1,16 +1,30 @@
-# React + Vite
+# Allan's Shoe Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React single page application for managing an online shoe store.
 
-Currently, two official plugins are available:
+## Setup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Clone the repo: `git clone https://github.com/Mageri-A/allan-shoe-store.git`
+2. Enter the folder: `cd allan-shoe-store`
+3. Install packages: `npm install`
+4. Start the server: `npm run server`
+5. In a second terminal, start the app: `npm run dev`
 
-## React Compiler
+## Usage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home:** introduces the store.
+- **Shop:** search by name, filter by location, edit or delete shoes.
+- **Admin Portal:** add a new shoe.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Client-side routing with React Router
+- Create, read, update and delete using json-server
+- `useState`, `useEffect`, `useContext`, `useRef`, `useId` and a custom `useProducts` hook
+- Responsive layout
+- Tests with Vitest and React Testing Library (`npm test`)
+
+## Known limitations
+
+- The Admin Portal has no login.
+- Data is stored locally in `db.json`, so the server must be running.
