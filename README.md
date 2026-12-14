@@ -2,6 +2,11 @@
 
 A React single page application for managing an online shoe store.
 
+## Live Demo
+
+- App: https://allan-shoe-store.vercel.app
+- API: https://allan-shoe-store.onrender.com/shoes
+
 ## Setup
 
 1. Clone the repo: `git clone https://github.com/Mageri-A/allan-shoe-store.git`
@@ -27,4 +32,5 @@ A React single page application for managing an online shoe store.
 ## Known limitations
 
 - The Admin Portal has no login.
-- Data is stored locally in `db.json`, so the server must be running.
+- The free API server sleeps when idle, so the first load can take about a minute.
+- Changes made on the live app reset when the server restarts.
