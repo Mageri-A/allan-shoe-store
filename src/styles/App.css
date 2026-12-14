@@ -124,3 +124,28 @@ button {
   border: 1px solid #999;
   min-width: 0;
 }
+/* Small screens: stack the sidebar above the shoes */
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: space-around;
+    padding: 1rem;
+  }
+
+  .shop {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sidebar {
+    flex: none;
+    max-width: none;
+  }
+
+  .shop .grid {
+    flex: none;
+  }
+
+  .panel {
+    margin: 0 1rem;
+  }
+}
