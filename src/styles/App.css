@@ -110,3 +110,17 @@ button {
   color: #fff;
   cursor: pointer;
 }
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.card .product-form {
+  margin-bottom: 0.5rem;
+}
+
+.card .product-form input {
+  border: 1px solid #999;
+  min-width: 0;
+}
