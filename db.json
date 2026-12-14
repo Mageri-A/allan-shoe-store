@@ -1,0 +1,16 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Allan's Shoe Store",
+      "description": "The go-to store for your shoe needs",
+      "phone_number": "0700-000000"
+    }
+  ],
+  "shoes": [
+    { "id": 1, "name": "Street Runner", "description": "Light running sneaker", "origin": "Vietnam", "price": 4500 },
+    { "id": 2, "name": "Classic Oxford", "description": "Black leather office shoe", "origin": "Italy", "price": 7800 },
+    { "id": 3, "name": "Savanna Boot", "description": "Tough suede ankle boot", "origin": "Kenya", "price": 6200 },
+    { "id": 4, "name": "Easy Slip-On", "description": "Casual canvas shoe", "origin": "China", "price": 2500 }
+  ]
+}
