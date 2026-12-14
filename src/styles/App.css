@@ -53,3 +53,32 @@ main h2,
   padding: 1rem;
   text-align: center;
 }
+.shop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex: 1 1 160px;
+  max-width: 220px;
+  padding: 1.5rem;
+}
+
+.sidebar input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem;
+  border-radius: 16px;
+  border: none;
+}
+
+.check {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.shop .grid {
+  flex: 4 1 320px;
+}
