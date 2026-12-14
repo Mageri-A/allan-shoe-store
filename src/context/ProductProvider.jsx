@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import { ProductContext } from "./ProductContext";
 
-const API = "http://localhost:3001/shoes";
+// Uses the live server on Vercel, and localhost on your computer
+const BASE = import.meta.env.VITE_API_URL || "http://localhost:3001";
+const API = `${BASE}/shoes`;
 
 // Shared fetch helper that fails loudly on a bad response
 async function request(url, method, body) {
